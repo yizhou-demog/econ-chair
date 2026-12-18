@@ -1,0 +1,10 @@
+{
+ "name":"这个经济系，交给你了","short_name":"经济系","lang":"zh-CN",
+ "description":"接过东岭大学经济系的钥匙，决定谁来上课、招哪位博士、聘哪位学者。每五年接受一次学科评估。",
+ "id":"./","start_url":"./","scope":"./","display":"standalone",
+ "background_color":"#141e3a","theme_color":"#18254a",
+ "icons":[
+  {"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+  {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+ ]
+}
